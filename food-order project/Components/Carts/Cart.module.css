@@ -1,0 +1,50 @@
+.cart_items{
+
+    list-style: none;
+    margin: 0;
+    padding:0;
+}
+
+.total{
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin: 1rem 0;
+    font-size: 1rem;
+    font-weight: bold;
+
+}
+
+.action{
+    text-align: center;
+    display: flex;
+    justify-content: flex-end;
+}
+
+
+.button_alt{
+
+    background-color: blueviolet;
+    width: 120px;
+    height: 50px;
+    border-radius: 20px;
+    border: none;
+    color: white;
+    margin: 3px;
+    font-weight: bold;
+    font-size: 1rem;
+}
+
+.button{
+
+    width: 120px;
+    height: 50px;
+    border-radius: 20px;
+    font-size: 1rem;
+    font-weight: bold;
+    border: none;
+    margin: 3px;
+    background-color: brown;
+    color: white;
+}

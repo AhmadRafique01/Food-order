@@ -1,0 +1,20 @@
+.input{
+
+
+    display: flex;
+   margin-bottom: .25rem;
+   align-items: center;
+}
+.input label{
+
+    font-weight: bold;
+    margin-right: 1rem;
+}
+.input input{
+
+
+    width: 3rem;
+    border-radius: 5px;
+    border:  1px solid #ccc;
+padding-left: .5rem;
+}
